@@ -1,4 +1,4 @@
-# Requirement - set routing in global config Pages.json rather than in certain page script.
+# Requirement - set routing in global config `pages.json` rather than in certain page script.
 
 ```
    ----> B
